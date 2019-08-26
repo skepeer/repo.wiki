@@ -1,9 +1,10 @@
 # MECHANICAL CLOCK
 A clock is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
 
+
 ## 1} The History Of Mechanical Clocks
 The mechanical clock was invented in the Middle Ages. Who made the first one and when is not known but it was around the end of the 13th century. In 1309 a clock is recorded in a church in Italy. The oldest working clock in the world is in Salisbury Cathedral. 
-)
+
                                               
 ## 2} Operation/Working
   All modern clocks use oscillation. 
@@ -85,7 +86,7 @@ Electronical components|Mechanical components
 
 ## 9} Hints and Ideas 
 
-## 10}References/Websites
+## 10} References/Websites
 ---------------------------
 ## Links
 
