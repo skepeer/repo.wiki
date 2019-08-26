@@ -1,15 +1,15 @@
 # MECHANICAL CLOCK
 A clock is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
 
-## The History Of Mechanical Clocks
+## 1} The History Of Mechanical Clocks
 The mechanical clock was invented in the Middle Ages. Who made the first one and when is not known but it was around the end of the 13th century. In 1309 a clock is recorded in a church in Italy. The oldest working clock in the world is in Salisbury Cathedral. 
 )
                                               
-## Operation/Working
+## 2} Operation/Working
   All modern clocks use oscillation. 
 Although the mechanisms they use vary, all oscillating clocks, mechanical, digital and atomic, work similarly and can be divided into analogous parts. They consist of an object that repeats the same motion over and over again, an oscillator, with a precisely constant time interval between each repetition, or 'beat'. Attached to the oscillator is a controller device, which sustains the oscillator's motion by replacing the energy it loses to friction and converts its oscillations into a series of pulses. The pulses are then counted by some type of counter, and the number of counts is converted into convenient units, usually seconds, minutes, hours, etc. Finally some kind of indicator displays the result in a human readable form. 
 (link:   )
-## Power source
+## 3} Power source
  
 (1)**In mechanical clocks**, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
 
@@ -26,7 +26,7 @@ Although the mechanisms they use vary, all oscillating clocks, mechanical, digit
 
 •	In atomic clocks the controller is an evacuated microwave cavity attached to a microwave oscillator controlled by a microprocessor. A thin gas of caesium atoms is released into the cavity where they are exposed to microwaves. A laser measures how many atoms have absorbed the microwaves, and an electronic feedback control system called a phase-locked loop tunes the microwave oscillator until it is at the frequency that causes the atoms to vibrate and absorb the microwaves.
 
-## components and sub-components
+## 4} Components and Sub-Components
 The internal mechanism of a watch, excluding the face and hands, is called the movement. All mechanical watches have these five parts: 
 
 A mainspring,[4] which stores mechanical energy to power the watch.
@@ -54,7 +54,7 @@ Repeater—a watch that chimes the hours audibly at the press of a button. This 
 Tourbillon—this expensive feature was originally designed to make the watch more accurate, but is now simply a demonstration of watchmaking virtuosity. In an ordinary watch the balance wheel oscillates at different rates, because of gravitational bias, when the watch is in different positions, causing inaccuracy. In a tourbillon, the balance wheel is mounted in a rotating cage so that it will experience all positions equally. The mechanism is usually exposed on the face to show it off.
 
  
-## Types of Clocks
+## 5} Types of Clocks
 Clocks can be classified by the type of time display, as well as by the method of timekeeping. 
 
 A modern quartz clock with a 24-hour face
@@ -63,26 +63,26 @@ A **linear clock** at London's Piccadilly Circus tube station. The 24 hour band 
 Analog clocks usually use a clock face which indicates time using rotating pointers called "hands" on a fixed numbered dial or dials. The standard clock face, known universally throughout the world, has a short "hour hand" which indicates the hour on a circular dial of 12 hours, making two revolutions per day, and a longer "minute hand" which indicates the minutes in the current hour on the same dial, which is also divided into 60 minutes. It may also have a "second hand" which indicates the seconds in the current minute. The only other widely used clock face today is the 24 hour analog dial, because of the use of 24 hour time in military organizations and timetables. Before the modern clock face was standardized during the Industrial Revolution, many other face designs were used throughout the years, including dials divided into 6, 8, 10, and 24 hours. 
 Another type of analog clock is the **sundial**, which tracks the sun continuously, registering the time by the shadow position of its gnomon. Because the sun does not adjust to daylight saving time, users must add an hour during that time. Corrections must also be made for the equation of time, and for the difference between the longitudes of the sundial and of the central meridian of the time zone that is being used (i.e. 15 degrees east of the prime meridian for each hour that the time zone is ahead of GMT). Sundials use some or part of the 24 hour analog dial. There also exist clocks which use a digital display despite having an analog mechanism—these are commonly referred to as flip clocks. Alternative systems have been proposed. For example, the "Twelv" clock indicates the current hour using one of twelve colors, and indicates the minute by showing a proportion of a circular disk, similar to a moon phase.
 
-## Purposes of Clock
- Many cities and towns traditionally have public clocks in a prominent location, such as a town square or city center. This one is on display at the center of the town of Robbins, North Carolina.
+## 6} Purposes of Clock
+
+It is one of the basic essentials for the man kind !!!!!!
  
-An old clock in a restaurant in Croatia
-Clocks are in homes, offices and many other places; smaller ones (watches) are carried on the wrist or in a pocket; larger ones are in public places, e.g. a railway station or church. A small clock is often shown in a corner of computer displays, mobile phones and many MP3 players. 
-The primary purpose of a clock is to display the time. Clocks may also have the facility to make a loud alert signal at a specified time, typically to waken a sleeper at a preset time; they are referred to as alarm clocks. The alarm may start at a low volume and become louder, or have the facility to be switched off for a few minutes then resume. Alarm clocks with visible indicators are sometimes used to indicate to children too young to read the time that the time for sleep has finished; they are sometimes called training clocks. 
-A clock mechanism may be used to control a device according to time, e.g. a central heating system, a VCR, or a time bomb (see: digital counter). Such mechanisms are usually called timers. Clock mechanisms are also used to drive devices such as solar trackers and astronomical telescopes, which have to turn at accurately controlled speeds to counteract the rotation of the Earth.
+***Clocks in modern world**
+
+A Clock mechanisms are also used to drive devices such as solar trackers and astronomical telescopes, which have to turn at accurately controlled speeds to counteract the rotation of the Earth.
  
 Most digital computers depend on an internal signal at constant frequency to synchronize processing; this is referred to as a clock signal. (A few research projects are developing CPUs based on asynchronous circuits.) Some equipment, including computers, also maintains time and date for use as required; this is referred to as time-of-day clock, and is distinct from the system clock signal, although possibly based on counting its cycles. 
 
-## Time standards
+## 7} Time standards
 Main articles: Time standard and Atomic clock
 For some scientific work timing of the utmost accuracy is essential. It is also necessary to have a standard of the maximum accuracy against which working clocks can be calibrated. An ideal clock would give the time to unlimited accuracy, but this is not realisable. Many physical processes, in particular including some transitions between atomic energy levels, occur at exceedingly stable frequency; counting cycles of such a process can give a very accurate and consistent time—clocks which work this way are usually called atomic clocks. Such clocks are typically large, very expensive, require a controlled environment, and are far more accurate than required for most purposes; they are typically used in a standards laboratory. 
 
-## Difference between Mechanical and Analog Clock
+## 8} Difference between Mechanical and Analog Clock
 Electronical components|Mechanical components
 ----------------|----------------------------
 *Electric cell |*Mechanical gares|
 
-## References/Websites
+## 9} References/Websites
 
 ## Links
 
