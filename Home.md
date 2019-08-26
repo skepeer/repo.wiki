@@ -3,7 +3,7 @@ A clock is an instrument used to measure, keep, and indicate time. The clock is 
 
 ## The History Of Mechanical Clocks
 The mechanical clock was invented in the Middle Ages. Who made the first one and when is not known but it was around the end of the 13th century. In 1309 a clock is recorded in a church in Italy. The oldest working clock in the world is in Salisbury Cathedral. 
-![clock](https://www.bing.com/images/search?view=detailV2&ccid=Zi5G9ml9&id=895197902E41E3F002037E9659F3A937AD1AD09F&thid=OIP.Zi5G9ml9VaRDXZyQgpg1CAHaHa&mediaurl=http%3a%2f%2fbestanimations.com%2fHomeOffice%2fClocks%2fclock-animated-gif-18.gif&exph=500&expw=500&q=images+of+clock&simid=608003132902739345&selectedIndex=10&ajaxhist=0)
+)
                                               
 ## Operation/Working
   All modern clocks use oscillation. 
@@ -77,8 +77,9 @@ Main articles: Time standard and Atomic clock
 For some scientific work timing of the utmost accuracy is essential. It is also necessary to have a standard of the maximum accuracy against which working clocks can be calibrated. An ideal clock would give the time to unlimited accuracy, but this is not realisable. Many physical processes, in particular including some transitions between atomic energy levels, occur at exceedingly stable frequency; counting cycles of such a process can give a very accurate and consistent time—clocks which work this way are usually called atomic clocks. Such clocks are typically large, very expensive, require a controlled environment, and are far more accurate than required for most purposes; they are typically used in a standards laboratory. 
 
 ## Difference between Mechanical and Analog Clock
-Mechanical clock|Analog clock
-----------------|---------------
+Electronical components|Mechanical components
+----------------|----------------------------
+*Electric cell |*Mechanical gares|
 
 ## References/Websites
 
