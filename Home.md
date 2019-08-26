@@ -12,7 +12,7 @@ In Britain each town had its own time and it was not standardized until the 1840
  *A chiming clock's mechanism.*
 The invention of the mechanical clock in the 13th century initiated a change in timekeeping methods from continuous processes, such as the motion of the gnomon's shadow on a sundial or the flow of liquid in a water clock, to periodic oscillatory processes, such as the swing of a pendulum or the vibration of a quartz crystal, which had the potential for more accuracy. All modern clocks use oscillation. 
 Although the mechanisms they use vary, all oscillating clocks, mechanical, digital and atomic, work similarly and can be divided into analogous parts. They consist of an object that repeats the same motion over and over again, an oscillator, with a precisely constant time interval between each repetition, or 'beat'. Attached to the oscillator is a controller device, which sustains the oscillator's motion by replacing the energy it loses to friction, and converts its oscillations into a series of pulses. The pulses are then counted by some type of counter, and the number of counts is converted into convenient units, usually seconds, minutes, hours, etc. Finally some kind of indicator displays the result in human readable form. 
-
+(link:   )
 ## Power source
  (1)**In mechanical clocks**, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
 (2)**In electric clocks**, the power source is either a battery or the AC power line. In clocks that use AC power, a small backup battery is often included to keep the clock running. 
@@ -64,7 +64,7 @@ For some scientific work timing of the utmost accuracy is essential. It is also 
 Mechanical clock|Analog clock
 ----------------|---------------
 
-## References
+## References/Websites
 
 ## Links
 
