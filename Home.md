@@ -2,10 +2,8 @@
 A clock is an instrument used to measure, keep, and indicate time. The clock is one of the oldest human inventions, meeting the need to measure intervals of time shorter than the natural units: the day, the lunar month, and the year. Devices operating on several physical processes have been used over the millennia.
 
 ## The History Of Mechanical Clocks
-The mechanical clock was invented in the Middle Ages. Who made the first one and when is not known but it was around the end of the 13th century. In 1309 a clock is recorded in a church in Italy. The oldest working clock in the world is in Salisbury Cathedral. It dates from 1386 and it has no dial. Instead, it chimes the hours. (Our word clock comes from the Latin word for bell **clocca**).
-Early clocks were normally in churches and they were very heavy because they were worked by weights. However, about 1450 the coiled spring was invented and it made possible portable clocks. The first watches were made in 1510. In the 16th century, some rich people had clocks in their homes but they were very expensive.
-Early clocks were not very accurate but in 1657 *Christiaan* Huygens introduced the pendulum. Clocks became far more accurate though they were still set using sundials.
- 
+The mechanical clock was invented in the Middle Ages. Who made the first one and when is not known but it was around the end of the 13th century. In 1309 a clock is recorded in a church in Italy. The oldest working clock in the world is in Salisbury Cathedral. 
+ The first watches were made in 1510. In the 16th century, some rich people had clocks in their homes but the
                                               
 ## Operation/Working
  *A chiming clock's mechanism.*
@@ -20,8 +18,7 @@ Although the mechanisms they use vary, all oscillating clocks, mechanical, digit
 (4)**Controller** This has the dual function of keeping the oscillator running by giving it 'pushes' to replace the energy lost to friction, and converting its vibrations into a series of pulses that serve to measure the time. 
 •	In mechanical clocks, this is the escapement, which gives precise pushes to the swinging pendulum or balance wheel, and releases one gear tooth of the escape wheel at each swing, allowing all the clock's wheels to move forward a fixed amount with each swing.
 •	In electronic clocks this is an electronic oscillator circuit that gives the vibrating quartz crystal or tuning fork tiny 'pushes', and generates a series of electrical pulses, one for each vibration of the crystal, which is called the clock signal.
-•	In atomic clocks the controller is an evacuated microwave cavity attached to a microwave oscillator controlled by a microprocessor. A thin gas of caesium atoms is released into the cavity where they are exposed to microwaves. A laser measures how many atoms have absorbed the microwaves, and an electronic feedback control system called a phase-locked loop tunes the microwave oscillator until it is at the frequency that causes the atoms to vibrate and absorb the microwaves. Then the microwave signal is divided by digital counters to become the clock signal.
-In mechanical clocks, the low Q of the balance wheel or pendulum oscillator made them very sensitive to the disturbing effect of the impulses of the escapement, so the escapement had a great effect on the accuracy of the clock, and many escapement designs were tried. The higher Q of resonators in electronic clocks makes them relatively insensitive to the disturbing effects of the drive power, so the driving oscillator circuit is a much less critical component.
+•	In atomic clocks the controller is an evacuated microwave cavity attached to a microwave oscillator controlled by a microprocessor. A thin gas of caesium atoms is released into the cavity where they are exposed to microwaves. A laser measures how many atoms have absorbed the microwaves, and an electronic feedback control system called a phase-locked loop tunes the microwave oscillator until it is at the frequency that causes the atoms to vibrate and absorb the microwaves.
 
 ## components and sub-components
 The internal mechanism of a watch, excluding the face and hands, is called the movement. All mechanical watches have these five parts: 
