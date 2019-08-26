@@ -82,7 +82,9 @@ For some scientific work timing of the utmost accuracy is essential. It is also 
 ## 8} Difference between Mechanical and Analog Clock
 Electronical components|Mechanical components
 ----------------|----------------------------
-*Electric cell |*Mechanical gares|
+|*Electric cell |*Mechanical gares|
+|*Dail train|*Balence wheel|
+|*Winding stem|*Main wheel|
 
 ## 9} Hints and Ideas 
 
