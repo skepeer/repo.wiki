@@ -23,11 +23,32 @@ Although the mechanisms they use vary, all oscillating clocks, mechanical, digit
 •	In atomic clocks the controller is an evacuated microwave cavity attached to a microwave oscillator controlled by a microprocessor. A thin gas of caesium atoms is released into the cavity where they are exposed to microwaves. A laser measures how many atoms have absorbed the microwaves, and an electronic feedback control system called a phase-locked loop tunes the microwave oscillator until it is at the frequency that causes the atoms to vibrate and absorb the microwaves. Then the microwave signal is divided by digital counters to become the clock signal.
 In mechanical clocks, the low Q of the balance wheel or pendulum oscillator made them very sensitive to the disturbing effect of the impulses of the escapement, so the escapement had a great effect on the accuracy of the clock, and many escapement designs were tried. The higher Q of resonators in electronic clocks makes them relatively insensitive to the disturbing effects of the drive power, so the driving oscillator circuit is a much less critical component.
 
-## Counter chain
-This counts the pulses and adds them up to get traditional time units of seconds, minutes, hours, etc. It usually has a provision for setting the clock by manually entering the correct time into the counter. 
-(1)In mechanical clocks this is done mechanically by a gear train, known as the wheel train. The gear train also has a second function; to transmit mechanical power from the power source to run the oscillator. There is a friction coupling called the *cannon pinion* between the gears driving the hands and the rest of the clock, allowing the hands to be turned to set the time.
-(2)In digital clocks a series of integrated circuit counters or dividers add the pulses up digitally, using binary logic. Often pushbuttons on the case allow the hour and minute counters to be incremented and decremented to set the time.
+## components and sub-components
+The internal mechanism of a watch, excluding the face and hands, is called the movement. All mechanical watches have these five parts: 
 
+A mainspring,[4] which stores mechanical energy to power the watch.
+
+A gear train, called the wheel train,[5] which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes, and hours. A separate part of the gear train, called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.
+
+A balance wheel, which oscillates back and forth. Each swing of the balance wheel takes precisely the same amount of time. This is the timekeeping element in the watch.
+
+An escapement mechanism, which has the dual function of keeping the balance wheel vibrating by giving it a push with each swing, and allowing the watch's gears to advance or 'escape' by a set amount with each swing. The periodic stopping of the gear train by the escapement makes the 'ticking' sound of the mechanical watch.
+
+An indicating dial, usually a traditional clock face with rotating hands, to display the time in human-readable form.
+Additional functions on a watch besides the basic timekeeping ones are traditionally called complications. Mechanical watches may have these complications: 
+Automatic winding or self-winding—in order to eliminate the need to wind the watch, this device winds the watch's mainspring automatically using the natural motions of the wrist, with a rotating-weight mechanism.
+
+Calendar—displays the date, and often the weekday, month, and year. Simple calendar watches do not account for the different lengths of the months, requiring the user to reset the date 5 times a year, but perpetual calendar watches account for this, and even leap years.[6] An annual calendar does not make the leap year adjustment, and treats February as a 30-day month, so the date must be reset on March 1 every year when it incorrectly says February 29 or 30.
+Alarm—a bell or buzzer that can be set to go off at a given time.
+
+Chronograph—a watch with additional stopwatch functions. Buttons on the case start and stop the second hand and reset it to zero, and usually several subdials display the elapsed time in larger units.
+Hacking feature—found on military watches, a mechanism that stops the second hand while the watch is being set. This enables watches to be synchronized to the precise second. This is now a very common feature on many watches.
+Moon phase dial—shows the phase of the moon with a moon face on a rotating disk.
+Wind indicator or power reserve indicator—mostly found on automatic watches, a subdial that shows how much power is left in the mainspring, usually in terms of hours left to run.
+
+Repeater—a watch that chimes the hours audibly at the press of a button. This rare complication was originally used before artificial lighting to check what time it was in the dark. These complex mechanisms are now only found as novelties in extremely expensive luxury watches.
+
+Tourbillon—this expensive feature was originally designed to make the watch more accurate, but is now simply a demonstration of watchmaking virtuosity. In an ordinary watch the balance wheel oscillates at different rates, because of gravitational bias, when the watch is in different positions, causing inaccuracy. In a tourbillon, the balance wheel is mounted in a rotating cage so that it will experience all positions equally. The mechanism is usually exposed on the face to show it off.
 ## Indicator
  
 A Cuckoo clock with mechanical automaton and sound producer striking on the 8th hour on the analog dial.
