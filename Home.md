@@ -83,8 +83,10 @@ Electronical components|Mechanical components
 ----------------|----------------------------
 *Electric cell |*Mechanical gares|
 
-## 9} References/Websites
+## 9} Hints and Ideas 
 
+## 10}References/Websites
+---------------------------
 ## Links
 
 
