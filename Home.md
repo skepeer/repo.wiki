@@ -10,13 +10,20 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 Although the mechanisms they use vary, all oscillating clocks, mechanical, digital and atomic, work similarly and can be divided into analogous parts. They consist of an object that repeats the same motion over and over again, an oscillator, with a precisely constant time interval between each repetition, or 'beat'. Attached to the oscillator is a controller device, which sustains the oscillator's motion by replacing the energy it loses to friction and converts its oscillations into a series of pulses. The pulses are then counted by some type of counter, and the number of counts is converted into convenient units, usually seconds, minutes, hours, etc. Finally some kind of indicator displays the result in a human readable form. 
 (link:   )
 ## Power source
- (1)**In mechanical clocks**, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
+ 
+(1)**In mechanical clocks**, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
+
 (2)**In electric clocks**, the power source is either a battery or the AC power line. In clocks that use AC power, a small backup battery is often included to keep the clock running. 
+
 (3)**Synchronized clocks** ,Synchronous electric clocks do not have an internal oscillator, but count cycles of the 50 or 60 Hz oscillation of the AC power line, which is synchronized by the utility to a precision oscillator. The counting may be done electronically, usually in clocks with digital displays, or, in analog clocks, the AC may drive a synchronous motor which rotates an exact fraction of a revolution for every cycle of the line voltage, and drives the gear train. 
 *e.g*;Computer real time clocks keep time with a quartz crystal, but can be periodically (usually weekly) synchronized over the Internet to atomic clocks (UTC), using the Network Time Protocol (NTP). Sometimes computers on a local area network (LAN) get their time from a single local server which is maintained accurately.
+
 (4)**Controller** This has the dual function of keeping the oscillator running by giving it 'pushes' to replace the energy lost to friction, and converting its vibrations into a series of pulses that serve to measure the time. 
+
 •	In mechanical clocks, this is the escapement, which gives precise pushes to the swinging pendulum or balance wheel, and releases one gear tooth of the escape wheel at each swing, allowing all the clock's wheels to move forward a fixed amount with each swing.
+
 •	In electronic clocks this is an electronic oscillator circuit that gives the vibrating quartz crystal or tuning fork tiny 'pushes', and generates a series of electrical pulses, one for each vibration of the crystal, which is called the clock signal.
+
 •	In atomic clocks the controller is an evacuated microwave cavity attached to a microwave oscillator controlled by a microprocessor. A thin gas of caesium atoms is released into the cavity where they are exposed to microwaves. A laser measures how many atoms have absorbed the microwaves, and an electronic feedback control system called a phase-locked loop tunes the microwave oscillator until it is at the frequency that causes the atoms to vibrate and absorb the microwaves.
 
 ## components and sub-components
@@ -45,14 +52,8 @@ Wind indicator or power reserve indicator—mostly found on automatic watches, a
 Repeater—a watch that chimes the hours audibly at the press of a button. This rare complication was originally used before artificial lighting to check what time it was in the dark. These complex mechanisms are now only found as novelties in extremely expensive luxury watches.
 
 Tourbillon—this expensive feature was originally designed to make the watch more accurate, but is now simply a demonstration of watchmaking virtuosity. In an ordinary watch the balance wheel oscillates at different rates, because of gravitational bias, when the watch is in different positions, causing inaccuracy. In a tourbillon, the balance wheel is mounted in a rotating cage so that it will experience all positions equally. The mechanism is usually exposed on the face to show it off.
-## Indicator
+
  
-A Cuckoo clock with mechanical automaton and sound producer striking on the 8th hour on the analog dial.
-This displays the count of seconds, minutes, hours, etc. in a human readable form. 
-(1)The earliest mechanical clocks in the 13th century didn't have a visual indicator and signalled the time audibly by striking bells. Many clocks to this day are striking clocks which strike the hour.
-(2)Analog clocks display time with an analog clock face, which consists of a round dial with the numbers 1 through 12, the hours in the day, around the outside. The hours are indicated with an hour hand, which makes two revolutions in a day, while the minutes are indicated by a minute hand, which makes one revolution per hour. In mechanical clocks a gear train drives the hands; in electronic clocks the circuit produces pulses every second which drive a stepper motor and gear train, which move the hands.
-(3)Digital clocks display the time in periodically changing digits on a digital display. A common misconception is that a digital clock is more accurate than an analog wall clock, but the indicator type is separate and apart from the accuracy of the timing source.
-(4)Talking clocks and the speaking clock services provided by telephone companies speak the time audibly, using either recorded or digitally synthesized voices.
 ## Types of Clocks
 Clocks can be classified by the type of time display, as well as by the method of timekeeping. 
 
