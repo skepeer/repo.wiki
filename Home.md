@@ -60,6 +60,10 @@ Most digital computers depend on an internal signal at constant frequency to syn
 Main articles: Time standard and Atomic clock
 For some scientific work timing of the utmost accuracy is essential. It is also necessary to have a standard of the maximum accuracy against which working clocks can be calibrated. An ideal clock would give the time to unlimited accuracy, but this is not realisable. Many physical processes, in particular including some transitions between atomic energy levels, occur at exceedingly stable frequency; counting cycles of such a process can give a very accurate and consistent time—clocks which work this way are usually called atomic clocks. Such clocks are typically large, very expensive, require a controlled environment, and are far more accurate than required for most purposes; they are typically used in a standards laboratory. 
 
+## Difference between Mechanical and Analog Clock
+Mechanical clock|Analog clock
+----------------|---------------
+
 ## References
 
 ## Links
@@ -72,61 +76,7 @@ For some scientific work timing of the utmost accuracy is essential. It is also 
 
 
 
-^ Turner 1984, p. 1 
-^ Cowan 1958, p. 58 
-^ Tower of the Winds – Athens 
-^ James, Peter (1995). Ancient Inventions. New York: Ballantine Books. p. 126. ISBN 978-0-345-40102-1. 
-^ William Godwin (1876). Lives of the Necromancers. London, F.J. Mason. p. 232. 
-^ Ibn al-Razzaz Al-Jazari (ed. 1974), The Book of Knowledge of Ingenious Mechanical Devices. Translated and annotated by Donald Routledge Hill, Dordrecht/D. Reidel. 
-^ Leonhard Schmitz; Smith, William (1875). A Dictionary of Greek and Roman Antiquities. London: John Murray. pp. 615 617. 
-^ Modern French "horloge" is very close; Spanish "reloj" and Portuguese "relógio" drop the first part of the word. 
-^ Bulletin de la société archéologique de Sens, year 1867, vol. IX, p. 390, available at www.archive.org. See also fr:Discussion:Horloge 
-^ The Chronicle of Jocelin of Brakelond, Monk of St. Edmundsbury: A Picture of Monastic and Social Life on the XIIth Century. London: Chatto and Windus. Translated and edited by L.C. Jane. 1910. 
-^ History of Song 宋史, Vol. 340 
-^ Mario Taddei. "The Book of Secrets is coming to the world after a thousand years: Automata existed already in the eleventh century!" (PDF). Leonardo3. Retrieved March 31, 2010. 
-^ Donald Routledge Hill (1991). "Arabic Mechanical Engineering: Survey of the Historical sources". Arabic Sciences and Philosophy. 1 (2): 167–186 [173]. doi:10.1017/S0957423900001478. 
-^ Jump up to: a b "Clocks - Crystalinks". www.crystalinks.com. Retrieved June 6, 2019. 
-^ Jump up to: a b North, John. God's Clockmaker: Richard of Wallingford and the Invention of Time. London: Hambledon and London (2005). 
-. 
-^ Dohrn-van Rossum, Gerhar (1997). History of the Hour: Clocks and Modern Temporal Orders. Univ. of Chicago Press. p. 121. ISBN 978-0-226-15510-4. 
-^ Milham, Willis I. (1945). Time and Timekeepers. New York: MacMillan. p. 121. ISBN 978-0-7808-0008-3. 
-^ "Clock". The New Encyclopædia Britannica. 4. Univ. of Chicago. 1974. p. 747. ISBN 978-0-85229-290-7. 
-^ Anzovin, Steve; Podell, Janet (2000). Famous First Facts: A record of first happenings, discoveries, and inventions in world history. H.W. Wilson. p. 440. ISBN 978-0-8242-0958-2. 
-^ p. 529, "Time and timekeeping instruments", History of astronomy: an encyclopedia, John Lankford, Taylor & Francis, 1997, ISBN 0-8153-0322-X. 
-^ Usher, Abbott Payson (1988). A history of mechanical inventions. Courier Dover Publications. p. 209. ISBN 978-0-486-25593-4. 
-^ Landes, David S. (1983). Revolution in Time. Cambridge, Massachusetts: Harvard University Press. ISBN 978-0-674-76802-4. 
-^ Willsberger, Johann (1975). Clocks & watches. New York: Dial Press. ISBN 978-0-8037-4475-2. full page color photo: 4th caption page, 3rd photo thereafter (neither pages nor photos are numbered). 
-^ Lance Day; Ian McNeil, eds. (1996). Biographical dictionary of the history of technology. Routledge (Routledge Reference). p. 116. ISBN 978-0-415-06042-4. 
-^ "Table clock c. 1650 attributed to Hans Buschmann that uses technical inventions by Jost Bürgi". The British Museum. Retrieved April 11, 2010. 
-^ "History of Clocks". 
-^ "The History of Mechanical Pendulum Clocks and Quartz Clocks". about.com. 2012. Retrieved June 16, 2012. 
-^ "History Of Clocks". 
-^ Horological Journal, September 2011, pp. 408–412. 
-^ John S. Rigden (2003). Hydrogen: The Essential Element. Harvard University Press. p. 185. ISBN 978-0-674-01252-3. 
-^ Gould, Rupert T. (1923). The Marine Chronometer. Its History and Development. London: J.D. Potter. p. 66. ISBN  
-^ Thomson, Ross (2009). Structures of Change in the Mechanical Age: Technological Invention in the United States 1790–1865. Baltimore, MD: The Johns Hopkins University Press. p. 34. ISBN 978-0-8018-9141-0. 
-^ Ronalds, B.F. (2016). Sir Francis Ronalds: Father of the Electric Telegraph. London: Imperial College Press. ISBN 978-1-78326-917-4. 
-^ "Electronic Quartz Wristwatch, 1969". IEEE History Center. Retrieved July 11, 2015. 
-^ Ost, Laura (August 22, 2013). "NIST Ytterbium Atomic Clocks Set Record for Stability". NIST. Retrieved June 30, 2016. 
-^ Warren A., Marrison (July 1948). "The Evolution of the Quartz Crystal Clock". Bell System Tech. J. 27 (3): 511–515. doi:10.1002/j.1538-7305.1948.tb01343.x. Retrieved February 25, 2017. 
-^ Jespersen, James; Fitz-Randolph, Jane; Robb, John (1999). From Sundials to Atomic Clocks: Understanding Time and Frequency. New York: Courier Dover. p. 39. ISBN 978-0-486-40913-9. 
-^ "How clocks work". InDepthInfo. W. J. Rayment. 2007. Retrieved June 4, 2008. 
-^ Milham, Willis I. (1945). Time and Timekeepers. New York: MacMillan. p. 74. ISBN 978-0-7808-0008-3. 
-^ Milham, 1945, p. 85 
-^ "Quality factor, Q". Glossary. Time and Frequency Division, NIST (National Institute of Standards and Technology). 2008. Archived from the original on May 4, 2008. Retrieved June 4, 2008. 
-^ Jespersen 1999, pp. 47–50 
-^ Riehle, Fritz (2004). Frequency Standards: Basics and Applications. Frequency Standards: Basics and Applications. Germany: Wiley VCH Verlag & Co. p. 9. Bibcode:2004fsba.book.....R. ISBN 978-3-527-40230-4. 
-^ Milham, 1945, pp. 325–328 
-^ Jespersen 1999, pp. 52–62 
-^ Seligman, Scott D. (1999). Chinese business etiquette:: a guide to protocol, manners, and culture in the People's Republic of China. Hachette Digital, Inc. 
-^ http://www.sohu.com/a/160882715_578225 别人过节喜庆的时候，不送钟表。送终和送钟谐音。 
-^ BBC Staff (January 26, 2015). "UK minister apologises for Taiwan watch gaffe". BBC News. Retrieved January 29, 2018. 
-^ Susan Kurth Clot deBroissia International Gift Giving Protocol 
-Bibliography[edit]
-Baillie, G.H., O. Clutton, & C.A. Ilbert. Britten’s Old Clocks and Watches and Their Makers (7th ed.). Bonanza Books (1956).
-Bolter, David J. Turing's Man: Western Culture in the Computer Age. The University of North Carolina Press, Chapel Hill, NC (1984). ISBN 0-8078-4108-0 pbk. Summary of the role of "the clock" in its setting the direction of philosophic movement for the "Western World". Cf. picture on p. 25 showing the verge and foliot. Bolton derived the picture from Macey, p. 20.
-Bruton, Eric (1982). The History of Clocks and Watches. New York: Crescent Books Distributed by Crown. ISBN 978-0-517-37744-4.
-Dohrn-van Rossum, Gerhard (1996). History of the Hour: Clocks and Modern Temporal Orders. Trans. Thomas Dunlap. Chicago: The University of Chicago Press. ISBN 978-0-226-15510-4.
+
 1.	^ Vincent, James (22 April 2015). "The most accurate clock ever built only loses one second every 15 billion years". The Verge. Retrieved 17 September 2016. 
 2.	^ Gibney, Elizabeth (4 June 2015). "Hyper-precise atomic clocks face off to redefine time". Nature. pp. 16–17. doi:10.1038/522016a. Retrieved 17 September 2016. 
 3.	^ Pogge, Richard W.; "Real-World Relativity: The GPS Navigation System" Accessed 30 June 2012. 
