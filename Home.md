@@ -3,11 +3,10 @@ A clock is an instrument used to measure, keep, and indicate time. The clock is 
 
 ## The History Of Mechanical Clocks
 The mechanical clock was invented in the Middle Ages. Who made the first one and when is not known but it was around the end of the 13th century. In 1309 a clock is recorded in a church in Italy. The oldest working clock in the world is in Salisbury Cathedral. 
- The first watches were made in 1510. In the 16th century, some rich people had clocks in their homes but the
+![clock](https://www.bing.com/images/search?view=detailV2&ccid=Zi5G9ml9&id=895197902E41E3F002037E9659F3A937AD1AD09F&thid=OIP.Zi5G9ml9VaRDXZyQgpg1CAHaHa&mediaurl=http%3a%2f%2fbestanimations.com%2fHomeOffice%2fClocks%2fclock-animated-gif-18.gif&exph=500&expw=500&q=images+of+clock&simid=608003132902739345&selectedIndex=10&ajaxhist=0)
                                               
 ## Operation/Working
- *A chiming clock's mechanism.*
-The invention of the mechanical clock in the 13th century initiated a change in timekeeping methods from continuous processes, such as the motion of the gnomon's shadow on a sundial or the flow of liquid in a water clock, to periodic oscillatory processes, such as the swing of a pendulum or the vibration of a quartz crystal, which had the potential for more accuracy. All modern clocks use oscillation. 
+  All modern clocks use oscillation. 
 Although the mechanisms they use vary, all oscillating clocks, mechanical, digital and atomic, work similarly and can be divided into analogous parts. They consist of an object that repeats the same motion over and over again, an oscillator, with a precisely constant time interval between each repetition, or 'beat'. Attached to the oscillator is a controller device, which sustains the oscillator's motion by replacing the energy it loses to friction and converts its oscillations into a series of pulses. The pulses are then counted by some type of counter, and the number of counts is converted into convenient units, usually seconds, minutes, hours, etc. Finally some kind of indicator displays the result in a human readable form. 
 (link:   )
 ## Power source
