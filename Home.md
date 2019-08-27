@@ -9,7 +9,7 @@ The mechanical clock was invented in the Middle Ages. Who made the first one and
 ## 2} Operation/Working
   All modern clocks use oscillation. 
 Although the mechanisms they use vary, all oscillating clocks, mechanical, digital and atomic, work similarly and can be divided into analogous parts. They consist of an object that repeats the same motion over and over again, an oscillator, with a precisely constant time interval between each repetition, or 'beat'. Attached to the oscillator is a controller device, which sustains the oscillator's motion by replacing the energy it loses to friction and converts its oscillations into a series of pulses. The pulses are then counted by some type of counter, and the number of counts is converted into convenient units, usually seconds, minutes, hours, etc. Finally some kind of indicator displays the result in a human readable form. 
-(link:   )
+(link: [http://www.historyofwatch.com/clock-facts/how-clocks-works/](m)  )
 ## 3} Power source
  
 (1)**In mechanical clocks**, the power source is typically either a weight suspended from a cord or chain wrapped around a pulley, sprocket or drum; or a spiral spring called a mainspring. Mechanical clocks must be wound periodically, usually by turning a knob or key or by pulling on the free end of the chain, to store energy in the weight or spring to keep the clock running.
@@ -30,9 +30,9 @@ Although the mechanisms they use vary, all oscillating clocks, mechanical, digit
 ## 4} Components and Sub-Components
 The internal mechanism of a watch, excluding the face and hands, is called the movement. All mechanical watches have these five parts: 
 
-A mainspring,[4] which stores mechanical energy to power the watch.
+A mainspring, which stores mechanical energy to power the watch.
 
-A gear train, called the wheel train,[5] which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes, and hours. A separate part of the gear train, called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.
+A gear train, called the wheel train, which has the dual function of transmitting the force of the mainspring to the balance wheel and adding up the swings of the balance wheel to get units of seconds, minutes, and hours. A separate part of the gear train, called the keyless work, allows the user to wind the mainspring and enables the hands to be moved to set the time.
 
 A balance wheel, which oscillates back and forth. Each swing of the balance wheel takes precisely the same amount of time. This is the timekeeping element in the watch.
 
@@ -42,7 +42,7 @@ An indicating dial, usually a traditional clock face with rotating hands, to dis
 Additional functions on a watch besides the basic timekeeping ones are traditionally called complications. Mechanical watches may have these complications: 
 Automatic winding or self-winding—in order to eliminate the need to wind the watch, this device winds the watch's mainspring automatically using the natural motions of the wrist, with a rotating-weight mechanism.
 
-*Calendar—displays the date, and often the weekday, month, and year. Simple calendar watches do not account for the different lengths of the months, requiring the user to reset the date 5 times a year, but perpetual calendar watches account for this, and even leap years.[6] An annual calendar does not make the leap year adjustment, and treats February as a 30-day month, so the date must be reset on March 1 every year when it incorrectly says February 29 or 30.
+*Calendar—displays the date, and often the weekday, month, and year. Simple calendar watches do not account for the different lengths of the months, requiring the user to reset the date 5 times a year, but perpetual calendar watches account for this, and even leap years. An annual calendar does not make the leap year adjustment, and treats February as a 30-day month, so the date must be reset on March 1 every year when it incorrectly says February 29 or 30.
 
 *Alarm—a bell or buzzer that can be set to go off at a given time.
 
@@ -87,7 +87,8 @@ Electronical components|Mechanical components
 |*Winding stem|*Main wheel|
 
 ## 9} Hints and Ideas 
-
+The clock would be made of  metal, wood and plastic ,which shows both date and day and will have two power source this could be modefied by using mechatronic system which includes alams ,and quarts system which shows acurate timeand date
+ link:(https://www.google.com/search?q=hints+and+ideas+to+create+mechanical+clock&oq=hints+&aqs=chrome.0.69i59j0j69i57j0l2j69i60.7725j1j7&sourceid=chrome&ie=UTF-8)
 ## 10} References/Websites
 1.Instructables.com ,
 2.the DIY networks.com ,
